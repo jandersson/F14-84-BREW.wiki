@@ -1,0 +1,1 @@
+Could not get status from WPA supplicant
