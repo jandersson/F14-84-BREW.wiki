@@ -1,0 +1,1 @@
+Raspberry Pi 2 cannot connect to wifi network. The wpa_gui displays this status message.
